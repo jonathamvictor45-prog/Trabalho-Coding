@@ -1,5 +1,7 @@
 # My Nassau Academy
 
+Repositório: https://github.com/jonathamvictor45-prog/Trabalho-Coding
+
 Portal acadêmico de **faltas e notas**: o aluno consulta suas notas, média e faltas; o professor lança notas e registra a chamada de cada aula.
 
 ## Equipe
